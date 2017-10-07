@@ -1,0 +1,1 @@
+Aquí podrá encontrar los diferentes reportes y la documentación del proyecto de análisis visual de las campañas presidenciales 2018 en Colombia para la Revista Semana.
