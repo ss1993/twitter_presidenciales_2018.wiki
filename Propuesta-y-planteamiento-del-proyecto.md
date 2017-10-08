@@ -59,8 +59,8 @@ Teniendo en cuenta lo anterior. Los datos que queremos recolectar de twitter tem
 
 #### Network - interacciones
 
-**Nodos**: Items de la tabla Seguidores
-**Links**: Hay un link entre un seguidor y otro en caso de que se hayan retweeteado mutuamente.
+* **Nodos**: Items de la tabla Seguidores
+* **Links**: Hay un link entre un seguidor y otro en caso de que se hayan retweeteado mutuamente.
   Atributos de los links:
     * Cantidad de retweets: el valor con la cantidad de retweets que han hecho entre si los seguidores.
 
