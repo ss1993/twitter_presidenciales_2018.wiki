@@ -10,15 +10,15 @@ Las redes sociales son una ventana al mundo electoral. Si bien las elecciones no
 
 Basándonos en varios artículos que podrá ver en la bibliografía, creemos que varias de las pistas para encontrar cuentas con una veracidad dudosa son las siguientes:
 
-1. Actividad: La actividad de estas posibles cuentas falsas suele comportarse de manera extraña. La actividad puede ser calculada como el número de tweets sobre la cantidad de días desde su creación. Si este numero supera los 50, 72 o 144 tweeets por día (dependiendo del criterio que se quiera tomar en cuenta), se considera como actividad sospechosa.
+1. **Actividad**: La actividad de estas posibles cuentas falsas suele comportarse de manera extraña. La actividad puede ser calculada como el número de tweets sobre la cantidad de días desde su creación. Si este numero supera los 50, 72 o 144 tweeets por día (dependiendo del criterio que se quiera tomar en cuenta), se considera como actividad sospechosa.
 
-2. Foto de perfil: La mayoría de cuentas falsas no suelen tener una foto de perfil asociada.
+2. **Foto de perfil**: La mayoría de cuentas falsas no suelen tener una foto de perfil asociada.
 
-3. Velocidad de retweets: Las cuentas falsas suelen retwittear un mismo tweet al mismo tiempo.
+3. **Velocidad de retweets**: Las cuentas falsas suelen retwittear un mismo tweet al mismo tiempo.
 
-4. Fecha de creación: Las cuentas falsas suelen ser creadas en una misma fecha.
+4. **Fecha de creación**: Las cuentas falsas suelen ser creadas en una misma fecha.
 
-5. Contenido en común: Un grupo de cuentas falsas presenta un comportamiento muy similar. Suelen retwittear los mismos posts, se retwittean entre ellos o se siguen mutuamente.
+5. **Contenido en común**: Un grupo de cuentas falsas presenta un comportamiento muy similar. Suelen retwittear los mismos posts, se retwittean entre ellos o se siguen mutuamente.
 
 
 ### What?
