@@ -79,7 +79,7 @@ Network - interacciones
 
 ## Propuesta de Solución - How?
 
-Line chart: Cada linea es un candidato, el eje x es el tiempo y el eje y el número de seguidores. Cada linea representa a un candidato distinto
-Horizon chart: Cada gráfica representa un tweet de un candidato dado, el eje x el tiempo y el eje y la cantidad de retweets.
-Calendar view: En cada día se muestra un color que representa la fecha de creación de los perfiles de un candidato dado.
-Matriz de adyacencia: Una matriz con los seguidores de cada candidato donde cada celda define si hay interacciones (retweets) entre los candidatos, y el color define qué tantas interacciones hay.
+* **Line chart**: Cada linea es un candidato, el eje x es el tiempo y el eje y el número de seguidores. Cada linea representa a un candidato distinto
+* **Horizon chart**: Cada gráfica representa un tweet de un candidato dado, el eje x el tiempo y el eje y la cantidad de retweets.
+* **Calendar view**: En cada día se muestra un color que representa la fecha de creación de los perfiles de un candidato dado.
+* **Matriz de adyacencia**: Una matriz con los seguidores de cada candidato donde cada celda define si hay interacciones (retweets) entre los candidatos, y el color define qué tantas interacciones hay.
