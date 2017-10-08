@@ -65,9 +65,7 @@ Network - interacciones
 **Links**: Hay un link entre un seguidor y otro en caso de que se hayan retweeteado mutuamente.
   Atributos de los links:
     * Cantidad de retweets: el valor con la cantidad de retweets que han hecho entre si los seguidores.
-
-
-
+ 
 ### Why?
 
 * **Discover** **Features** (picos de seguidores) entre el número de seguidores por candidato a través del tiempo.
@@ -75,7 +73,8 @@ Network - interacciones
 * **Discover** **Topologies** (clusters) entre los seguidores de un candidato (donde los seguidores están conectados por una cantidad de retweets dada por parámetro).
 * **Discover** **Features** (picos) en las fechas de la creación en los seguidores de un candidato.
 * **Discover** **Features** (clusters) entre los followers y los friends de los seguidores de un candidato.
-* **Discover** **Features** (picos de interacciones) entre la cantidad de retweets de los tweets de los candidatos por segundo.    
+* **Discover** **Features** (picos de interacciones) entre la cantidad de retweets de los tweets de los candidatos por segundo.
+* **Compare** **Features** (cantidad de followers sin foto) entre los candidatos    
 
 ## Propuesta de Solución - How?
 
@@ -83,3 +82,9 @@ Network - interacciones
 * **Horizon chart**: Cada gráfica representa un tweet de un candidato dado, el eje x el tiempo y el eje y la cantidad de retweets.
 * **Calendar view**: En cada día se muestra un color que representa la fecha de creación de los perfiles de un candidato dado.
 * **Matriz de adyacencia**: Una matriz con los seguidores de cada candidato donde cada celda define si hay interacciones (retweets) entre los candidatos, y el color define qué tantas interacciones hay.
+* **Bar chart**: Cada barra representa un candidato y la altura la cantidad de followers que tienen sin foto.
+
+## Bibliografía
+
+[Botsport: twelve ways to spot a bot](https://medium.com/dfrlab/botspot-twelve-ways-to-spot-a-bot-aedc7d9c110c)
+[Tweetometro](http://tweetometro.co)
